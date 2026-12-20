@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/abdullahayyad?tab=followers"><img src="https://img.shields.io/github/followers/abdullahayyad?style=for-the-badge&logo=github&label=Followers&color=24292f" alt="GitHub followers"></a>
+  <a href="https://pypi.org/project/skillguard-scanner/"><img src="https://img.shields.io/badge/PyPI-skillguard--scanner-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"></a>
 </p>
 
 ---
@@ -21,7 +22,7 @@ class Abdullah:
     based_in  = "Palestine 🇵🇸"
     speaks    = ["Arabic", "English"]
     code      = ["Python", "Java", "C++", "Dart", "Swift"]
-    building  = ["Flutter mobile apps", "Google Maps & Firebase integrations"]
+    building  = ["Flutter packages & apps", "Security tooling for AI agent skills"]
     learning  = ["Modern web development"]
     off_hours = ["Electronics", "Creative coding", "Gaming"]
 
@@ -41,8 +42,9 @@ class Abdullah:
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**ultimate_carousel**](https://github.com/abdullahayyad/ultimate_carousel) | Flutter package: 54 carousel transitions and 15 page indicators behind one widget ([live demo](https://abdullahayyad.github.io/ultimate_carousel/)) | Flutter · Dart |
-| [**live_timer_markers**](https://github.com/abdullahayyad/live_timer_markers) | Flutter package: live count-up and countdown timers on Google Maps markers | Flutter · Dart · Google Maps |
+| [**SkillGuard**](https://github.com/abdullahayyad/skillguard) | Security scanner, uplift tester and token-cost catalog for AI agent skills (`SKILL.md`), with a CLI, a GitHub Action and a [catalog site](https://abdullahayyad.github.io/skillguard/) | Python · [![PyPI](https://img.shields.io/pypi/v/skillguard-scanner?label=PyPI)](https://pypi.org/project/skillguard-scanner/) |
+| [**ultimate_carousel**](https://github.com/abdullahayyad/ultimate_carousel) | Flutter package: 54 carousel transitions and 15 page indicators behind one widget ([live demo](https://abdullahayyad.github.io/ultimate_carousel/)) | Flutter · Dart · [![pub](https://img.shields.io/pub/v/ultimate_carousel?label=pub.dev)](https://pub.dev/packages/ultimate_carousel) [![likes](https://img.shields.io/pub/likes/ultimate_carousel)](https://pub.dev/packages/ultimate_carousel/score) |
+| [**live_timer_markers**](https://github.com/abdullahayyad/live_timer_markers) | Flutter package: live count-up and countdown timers on Google Maps markers | Flutter · Dart · [![pub](https://img.shields.io/pub/v/live_timer_markers?label=pub.dev)](https://pub.dev/packages/live_timer_markers) [![likes](https://img.shields.io/pub/likes/live_timer_markers)](https://pub.dev/packages/live_timer_markers/score) |
 | [**VPN App UI**](https://github.com/abdullahayyad/vpn_design) | Classic-style VPN app interface in Flutter, set up for mobile, web and desktop | Flutter · Dart |
 | [**Clean Architecture + MVVM**](https://github.com/abdullahayyad/clean_architecture) | Flutter movie app built with Clean Architecture and MVVM on TheMovieDB API | Flutter · Dart |
 | [**iOS Clean Architecture Sample**](https://github.com/abdullahayyad/IOS-Swift-CleanArchitecture-Sample) | Swift project structured with Clean Architecture, with unit tests, UI tests and SwiftLint | Swift · iOS |
